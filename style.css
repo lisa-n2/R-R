@@ -1516,3 +1516,26 @@ html {
 .postscript {
     font-size: 0.9rem;
 }
+
+/* Boarding pass — all screen sizes */
+
+#airport-screen:not([hidden]) {
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+#airport-screen > * {
+    flex-shrink: 0;
+}
+
+#boarding-pass {
+    flex-shrink: 0;
+    height: auto;
+    margin: auto 0;
+}
+
+#board-flight {
+    display: block;
+    width: 100%;
+    margin: 20px auto 10px;
+}
