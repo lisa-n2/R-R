@@ -705,11 +705,18 @@ function showDialogue() {
     readerChoices.hidden = false;
 }
 
-   nextButton.textContent = line.revealPanel
-    ? "Scroll down ↓"
-    : currentLine === dialogue.length - 1
-        ? "The End →"
-        : "Continue →";
+    nextButton.textContent = line.revealPanel
+        ? "Scroll down ↓"
+        : currentLine === dialogue.length - 1
+            ? "The End →"
+            : "Continue →";
+
+    hugButton.hidden = !line.hug;
+
+    if (line.hug) {
+        nextButton.hidden = true;
+    }
+
 }
 
 
