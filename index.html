@@ -1,0 +1,456 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roachy & Ratatouille</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png"
+      href="assets/branding/Rfavicon.png">
+</head>
+<body>
+
+<header class="comic-title">
+
+    <h1>
+        <span class="title-roachy">Roachy</span>
+        <span class="title-ratatouille">
+            &amp; Ratatouille
+        </span>
+    </h1>
+
+    <p class="episode-label">
+        EP.01 - Operation Affection
+    </p>
+
+</header>
+
+<main class="comic">
+
+    <section class="panel" id="panel-1">
+
+        <div class="background"></div>
+
+        <img class="character roachy"
+             src="assets/characters/roachy/roachy-sit.png"
+             alt="Roachy sitting on the sofa">
+
+        <img class="character ratatouille"
+             src="assets/characters/ratatouille/ratatouille-hug.png"
+             alt="Ratatouille asking for a hug">
+
+        <div class="speech-bubble roachy-dialogue"></div>
+
+        <div class="speech-bubble ratatouille-dialogue"></div>
+
+    </section>
+    
+    <div class="comic-gutter" id="gutter-1" hidden>
+    <span class="sound-effect">WHOOSH!</span>
+    </div>
+
+    <section class="panel" id="panel-2" hidden>
+
+    <div class="background hallway"></div>
+
+    <img class="character hallway-roachy"
+         src="assets/characters/roachy/roachy-sneak.png"
+         alt="Roachy sneaking into the hallway">
+
+    <img class="character hallway-ratatouille"
+     src="assets/characters/ratatouille/ratatouille-mischief.png"
+     alt="Ratatouille entering the hallway">
+
+     <img class="hug-sprite"
+     src="assets/characters/shared/sisters-hug.png"
+     alt="Roachy and Ratatouille hugging">
+
+    <div class="hug-effects"></div>
+
+    <div class="speech-bubble roachy-dialogue-2"></div>
+
+    <div class="speech-bubble ratatouille-dialogue-2"></div>
+
+    </section>
+
+    <div id="reader-choices" hidden>
+
+    <button class="choice" data-answer="yes">
+        Yes, unfortunately.
+    </button>
+
+    <button class="choice" data-answer="wall">
+        No. I'm a wall.
+    </button>
+
+    </div>
+
+    <button id="next-dialogue">Continue →</button>
+    <button id="hug-button" hidden>
+    HUG!
+    </button>
+</main>
+
+
+<section id="credits-screen" hidden>
+
+    <div class="credits-roll">
+
+        <p>A ROACHY ORIGINAL PRODUCTION</p>
+
+        <h1>Operation Affection</h1>
+
+        <div class="credit-group">
+            <p>Starring</p>
+
+            <h2>Martha as Ratatouille</h2>
+            <p>Professional affection terrorist</p>
+
+            <h2>Elizabeth as Roachy</h2>
+            <p>Victim of ratatouille's affection</p>
+
+            <h2>You, the Reader</h2>
+            <p>Accomplice.</p>
+        </div>
+
+        <div class="credit-group">
+            <p>Written, directed and produced by</p>
+            <h2>Roachy</h2>
+        </div>
+
+        <p>No rats or roaches were harmed in the
+            making of this episode.</p>
+
+        <h1>THE END.</h1>
+
+    </div>
+
+    <div id="post-credits" hidden>
+        <p id="post-credits-text"></p>
+
+        <button id="birthday-continue" hidden>
+            Continue →
+        </button>
+    </div>
+
+</section>
+
+<section id="airport-screen" hidden>
+
+    <div class="departure-board">
+
+        <div class="airport-name">
+            RATATOUILLE INTERNATIONAL AIRPORT
+        </div>
+
+        <h1>DEPARTURES ✈</h1>
+
+        <div class="flight-row flight-header">
+            <span>FLIGHT</span>
+            <span>DESTINATION</span>
+            <span>STATUS</span>
+        </div>
+
+        <div class="flight-row flight-info">
+            <span>RT016</span>
+            <span>CHAPTER 16</span>
+            <span class="flight-status">BOARDING</span>
+        </div>
+
+    </div>
+
+    <p class="airport-announcement">
+        Passenger Martha, please proceed to Gate 16.
+        Your adventure awaits.
+    </p>
+
+    <button id="collect-pass">
+        Collect boarding pass →
+    </button>
+
+    <div id="boarding-pass" hidden>
+
+    <div class="pass-header">
+        <h2>✈ RATATOUILLE AIRLINES</h2>
+        <p>Sweet Sixteen Edition</p>
+    </div>
+
+    <div class="pass-body">
+
+        <p class="pass-label">PASSENGER</p>
+        <h1>MARTHA</h1>
+
+        <div class="flight-route">
+            <div>
+                <h2>015</h2>
+                <p>Chapter fifteen</p>
+            </div>
+
+            <span>✈</span>
+
+            <div>
+                <h2>016</h2>
+                <p>Chapter sixteen</p>
+            </div>
+        </div>
+
+        <div class="pass-details">
+
+            <div>
+                <p>FLIGHT</p>
+                <strong>RT016</strong>
+            </div>
+
+            <div>
+                <p>GATE</p>
+                <strong>16</strong>
+            </div>
+
+            <div>
+                <p>SEAT</p>
+                <strong>1A</strong>
+            </div>
+
+            <div>
+                <p>CLASS</p>
+                <strong>First class, obviously.</strong>
+            </div>
+
+            <div>
+                <p>CAPTAIN</p>
+                <strong>Martha</strong>
+            </div>
+
+            <div>
+                <p>BAGGAGE</p>
+                <strong>32 sweet teeth</strong>
+            </div>
+
+        </div>
+
+        <div class="pass-barcode"></div>
+
+        <p class="pass-number">RATATOUILLE016</p>
+
+        <button id="board-flight">
+            Board your flight ✈
+        </button>
+
+    </div>
+
+</div>
+
+</section>
+
+<section id="flight-screen" hidden>
+
+    <div id="takeoff-announcement">
+        <p>RATATOUILLE AIRLINES</p>
+
+        <h1>Prepare for takeoff.</h1>
+
+        <p>Next destination: Chapter 16.</p>
+    </div>
+
+    <div id="flight-cabin" hidden>
+
+        <p class="flight-brand">
+            RATATOUILLE AIRLINES · RT016
+        </p>
+
+        <div class="airplane-window">
+
+            <div class="window-sky">
+
+                <div class="cloud cloud-one"></div>
+                <div class="cloud cloud-two"></div>
+                <div class="cloud cloud-three"></div>
+                <div class="cloud cloud-four"></div>
+
+                <div class="airplane-wing"></div>
+
+            </div>
+
+        </div>
+
+        <div class="flight-caption">
+
+            <p>DESTINATION</p>
+
+            <h1>Chapter 16</h1>
+
+            <p>Cleared for takeoff.</p>
+
+        </div>
+
+        <button id="captain-announcement">
+            Captain's announcement
+        </button>
+
+    </div>
+<div id="birthday-message" hidden>
+
+    <p class="message-label">
+        A SPECIAL IN-FLIGHT ANNOUNCEMENT
+    </p>
+
+    <h1>To my dearest Martha,</h1>
+
+    <p class="message-paragraph">
+        As much as I complain about your relentless
+        demands for love and affection, I hope you
+        never doubt how much of it I have for you.
+    </p>
+
+    <p class="message-paragraph">
+        Sixteen is such a beautiful age to be.
+        There's so much of the world you haven't seen,
+        so many versions of yourself you haven't met,
+        and so many dreams waiting for you to chase.
+    </p>
+
+    <p class="message-paragraph">
+        I hope you never lose your silliness, your
+        optimism, your ability to find joy in the
+        smallest things, or your ridiculously
+        expensive taste.
+    </p>
+
+    <p class="message-paragraph">
+        I hope you become the pilot you've dreamed
+        of being and that life takes you to places
+        beyond even your imagination.
+    </p>
+
+    <p class="message-paragraph">
+        But most importantly, I hope you grow into
+        someone you're proud of, without ever feeling
+        like you have to stop being yourself.
+    </p>
+
+    <p class="message-paragraph">
+        There will be turbulence along the way.
+        You're allowed to change your destination,
+        take your time, and figure things out as you go.
+    </p>
+
+    <p class="message-paragraph">
+        No matter how old we get, how far apart we
+        live, or where life takes us, you'll always
+        have a sister in your corner.
+    </p>
+
+    <p class="message-paragraph">
+        Even when she's pretending to be annoyed
+        by your existence.
+    </p>
+
+    <p class="message-paragraph birthday-wish">
+        Happy 16th birthday, you little rat.
+        I love you so much!.
+    </p>
+
+    <p class="message-paragraph signature">
+        With love and limited hugs,<br>
+        Roachy ♡
+    </p>
+
+    <p class="message-paragraph postscript">
+        P.S. I don't wanna hear anything about me having feelings after this.
+    </p>
+
+    <button id="finish-flight" hidden>
+        Continue ✈
+    </button>
+
+</div>
+
+</section>
+<section id="birthday-finale" hidden>
+
+    <p class="finale-brand">
+        RATATOUILLE AIRLINES · RT016
+    </p>
+
+    <div class="birthday-emblem">
+
+        <svg viewBox="0 0 320 240">
+
+            <circle cx="160" cy="120" r="100"
+                fill="#f9eaf0" />
+
+            <path id="heart-flight-path"
+                d="M160 205
+                   C110 165 40 115 65 65
+                   C90 15 145 40 160 80
+                   C175 40 230 15 255 65
+                   C280 115 210 165 160 205"
+                fill="none"
+                stroke="#b94f79"
+                stroke-width="2"
+                stroke-dasharray="6 7" />
+
+            <text x="160" y="145"
+                text-anchor="middle"
+                font-size="85"
+                font-weight="bold"
+                fill="#843b58">
+                16
+            </text>
+
+            <g>
+                <path
+                    d="M-14 -3 L-5 -3 L-10 -16
+                       L-4 -16 L5 -3 L15 -3
+                       Q22 0 15 3 L5 3 L-4 16
+                       L-10 16 L-5 3 L-14 3 Z"
+                    fill="#b94f79" />
+
+                <animateMotion
+                    dur="8s"
+                    repeatCount="indefinite"
+                    rotate="auto">
+
+                    <mpath href="#heart-flight-path" />
+
+                </animateMotion>
+            </g>
+
+        </svg>
+
+    </div>
+
+    <h1>Happy Birthday,<br>Captain Martha!</h1>
+
+    <p class="finale-subtitle">
+        The world is yours to explore.
+    </p>
+
+    <p>Your adventure has only just begun.</p>
+
+    <div class="finale-buttons">
+
+        <button id="replay-comic">
+            Replay the comic
+        </button>
+
+        <button id="reread-message">
+            Revisit your birthday message
+        </button>
+
+    </div>
+
+    <p class="finale-signature">
+        Made with love by Roachy ♡
+    </p>
+
+</section>
+
+<div id="screen-fade" aria-hidden="true"></div>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
