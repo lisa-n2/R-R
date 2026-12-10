@@ -552,7 +552,8 @@ function showDialogue() {
     }
 
     if (line.hallwayEntrance) {
-        hallwayRatatouille.classList.add("entered");
+    ratatouille.classList.remove("entered");
+    hallwayRatatouille.classList.add("entered");
     }
 
     if (line.pause) {
